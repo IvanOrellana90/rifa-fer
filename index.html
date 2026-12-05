@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rifa a beneficio de Fernanda 💗</title>
-  <meta name="description" content="Rifa solidaria para ayudar a Fernanda y su familia con los gastos de su hospitalización. Cada número es una oportunidad para ayudar." />
-  <meta property="og:title" content="Rifa a beneficio de Fernanda 💗" />
-  <meta property="og:description" content="Cada número tiene un valor de $2.000 y es una oportunidad para ayudar. ¡Reserva el tuyo!" />
+  <meta name="description" content="Rifa solidaria a beneficio de Fernanda y su familia. La rifa finalizó: revisa aquí los premios y ganadores del sorteo." />
+  <meta property="og:title" content="Rifa a beneficio de Fernanda 💗 — ¡Ya tenemos ganadores!" />
+  <meta property="og:description" content="Gracias por participar. Revisa los premios y ganadores del sorteo." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -19,18 +19,23 @@
   <header class="hero">
     <p class="hero__kicker">Rifa a beneficio de</p>
     <h1 class="hero__title">Fernanda</h1>
-    <p class="hero__subtitle">Tu aporte hace la diferencia 💗</p>
-    <a class="btn btn--primary hero__cta" href="#numeros">¡Quiero mi número!</a>
+    <p class="hero__subtitle">¡Gracias por participar! 💗</p>
+    <a class="btn btn--primary hero__cta" href="#ganadores">Ver ganadores 🎉</a>
   </header>
 
   <main>
 
-    <!-- ============================== PROGRESO -->
+    <!-- ============================== AGRADECIMIENTO + RECAUDACIÓN (rifa finalizada) -->
     <section class="section progress" id="progreso" aria-live="polite">
       <div class="card progress__card">
+        <h2 class="thanks__title">¡Gracias por participar! 💗</h2>
+        <p class="thanks__text">
+          La rifa ya finalizó. Gracias a cada persona que compró su número, a los encargados(as) que vendieron
+          con tanto cariño y a quienes donaron los premios. Todo lo reunido va en ayuda de Fer, la Fran y Panchito.
+        </p>
         <div class="progress__amounts">
           <div>
-            <span class="progress__label">Llevamos</span>
+            <span class="progress__label">Recaudamos</span>
             <strong class="progress__raised" id="recaudado">—</strong>
           </div>
           <div class="progress__goal-wrap">
@@ -38,18 +43,69 @@
             <strong class="progress__goal" id="meta">—</strong>
           </div>
         </div>
-        <div class="progress__bar" role="progressbar" aria-label="Avance de la recaudación" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barra">
+        <div class="progress__bar" role="progressbar" aria-label="Recaudación final" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barra">
           <div class="progress__fill" id="barra-fill"></div>
           <span class="progress__pct" id="porcentaje">0%</span>
         </div>
         <p class="progress__missing" id="faltan">Cargando datos de la rifa…</p>
-        <p class="progress__updating" id="updating" hidden>🔄 Actualizando datos en vivo…</p>
-        <div class="progress__stats">
-          <div class="stat stat--paid"><strong id="stat-pagados">—</strong><span>pagados</span></div>
-          <div class="stat stat--reserved"><strong id="stat-reservados">—</strong><span>reservados</span></div>
-          <div class="stat stat--free"><strong id="stat-disponibles">—</strong><span>disponibles</span></div>
-        </div>
+        <p class="progress__updating" id="updating" hidden>🔄 Actualizando datos…</p>
       </div>
+    </section>
+
+    <!-- ============================== GANADORES -->
+    <!-- Resultado oficial: sorteo realizado con Google Gemini sobre el Google Sheet de la rifa.
+         Un ticket se identifica por encargado(a) + número: cada pestaña tiene sus propios números del 1 al 50. -->
+    <section class="section winners" id="ganadores">
+      <h2 class="section__title">Premios y ganadores 🎉</h2>
+      <p class="winners__intro">
+        Gracias a todos los que participaron y ayudaron a Fer 💗. Estos son los resultados del sorteo.
+        Recuerda que cada número se identifica junto a su <strong>encargado(a)</strong>.
+      </p>
+
+      <ol class="winners__list">
+        <li class="card winner"><span class="winner__prize-num">1</span><div><p class="winner__prize">canasta 1: 1 queso del sur, y 1 miel del sur, mermelada casera, sopaipillas para freír</p><p class="winner__ticket"><strong>N° 22 - Ximena Martens</strong></p><p class="winner__vendor">Encargado(a): Anita Vives</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">2</span><div><p class="winner__prize">canasta 2: 1 queso del sur, y 1 miel del sur, mermelada casera</p><p class="winner__ticket"><strong>N° 12 - Valeska Valenzuela</strong></p><p class="winner__vendor">Encargado(a): Vale Ortega</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">3</span><div><p class="winner__prize">Licuadora</p><p class="winner__ticket"><strong>N° 33 - Billy Fuentes</strong></p><p class="winner__vendor">Encargado(a): Jean Fuentes</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">5</span><div><p class="winner__prize">Entrada doble al cine</p><p class="winner__ticket"><strong>N° 15 - Natalia Corvalan</strong></p><p class="winner__vendor">Encargado(a): Pola</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">6</span><div><p class="winner__prize">uniforme clínico <a href="https://instagram.com/scrubsmania" target="_blank" rel="noopener">@scrubsmania</a></p><p class="winner__ticket"><strong>N° 18 - AMANDA SINGH</strong></p><p class="winner__vendor">Encargado(a): Belén Vega</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">7</span><div><p class="winner__prize">2 pares de aros arcilla <a href="https://instagram.com/aliciamorrisclay" target="_blank" rel="noopener">@aliciamorrisclay</a></p><p class="winner__ticket"><strong>N° 23 - Betzaida Méndez</strong></p><p class="winner__vendor">Encargado(a): Javi Lecannelier</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">8</span><div><p class="winner__prize">Limpieza Dental</p><p class="winner__ticket"><strong>N° 7 - Ignacio Barrios</strong></p><p class="winner__vendor">Encargado(a): Francisco Barrios</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">9</span><div><p class="winner__prize">Sandwichera viral</p><p class="winner__ticket"><strong>N° 31 - Mirta Morel</strong></p><p class="winner__vendor">Encargado(a): Cami Iglesias</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">10</span><div><p class="winner__prize">Minipimer</p><p class="winner__ticket"><strong>N° 19 - Gonzalo hurtado</strong></p><p class="winner__vendor">Encargado(a): Nicolás Cárdenas</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">11</span><div><p class="winner__prize">2 asesorías lactancia o evaluacion MOF</p><p class="winner__ticket"><strong>N° 3 - Eduardo Paredes</strong></p><p class="winner__vendor">Encargado(a): Paz Hurtado</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">12</span><div><p class="winner__prize">3 panes de hogazas más 2 cajas de bolleria <a href="https://www.instagram.com/pan.presente/" target="_blank" rel="noopener">@pan.presente</a></p><p class="winner__ticket"><strong>N° 13 - Camila Woldarsky</strong></p><p class="winner__vendor">Encargado(a): Javi Urzúa</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">13</span><div><p class="winner__prize">Caja de 12 vinos</p><p class="winner__ticket"><strong>N° 44 - Víctor Makrinov</strong></p><p class="winner__vendor">Encargado(a): Víctor Makrinov</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">14</span><div><p class="winner__prize">Botella Licor Nuvo L' SPIRIT de PARIS</p><p class="winner__ticket"><strong>N° 9 - María Isabel Vives</strong></p><p class="winner__vendor">Encargado(a): Antonia y Agustín Barrios</p></div></li>
+        <li class="card winner"><span class="winner__prize-num">15</span><div><p class="winner__prize">Un vuelo en parapente <a href="https://instagram.com/peucoparapentes" target="_blank" rel="noopener">@peucoparapentes</a></p><p class="winner__ticket"><strong>N° 16 - Leonor Pavez</strong></p><p class="winner__vendor">Encargado(a): Camila Polanco</p></div></li>
+      </ol>
+
+      <p class="winners__contact">Si eres ganador(a), tu encargado(a) se pondrá en contacto contigo para coordinar la entrega de tu premio. 🎁</p>
+
+      <details class="card winners__method">
+        <summary>¿Cómo se hizo el sorteo? 🤖</summary>
+        <p>El sorteo se realizó con <strong>Google Gemini</strong>, conectado directamente a la planilla de la rifa. Este es el prompt exacto que se usó:</p>
+        <pre class="winners__prompt">Accede a la hoja de cálculo de Google Drive llamada "Rifa a beneficio Fer Armesto" y realiza un sorteo aleatorio siguiendo exactamente estas instrucciones (ejecútalo directamente sin pedirme confirmación):
+
+1. Premios a sortear: Lee todos los premios listados en la pestaña "Premios" (columnas "N° Premio" y "Descripción del premio").
+
+2. Participantes válidos: Revisa todas las demás pestañas del documento (las que tienen nombres de personas). De cada pestaña, extrae únicamente las filas donde la columna "Estado" diga exactamente "Pagado". Ignora los números en estado "Reservado", "Disponible" o vacíos.
+
+3. Reglas del sorteo:
+   - Junta todos los números pagados de todas las pestañas en una sola bolsa común para que cada número pagado tenga la misma probabilidad de ganar.
+   - Asigna un ganador de forma completamente aleatoria a cada uno de los premios.
+   - Un mismo ticket ganador (misma pestaña + mismo número) no puede ganar más de un premio.
+
+4. Resultado en el documento: Crea una nueva pestaña llamada "Resultados Sorteo" con una tabla que tenga exactamente estas 4 columnas:
+   - Columna A: N° Premio
+   - Columna B: Descripción del premio
+   - Columna C: Nombre de la pestaña (vendedor)
+   - Columna D: Número y nombre del comprador ganador (formato: "N° [Número] - [Nombre comprador]")
+
+5. Resultado en pantalla: Una vez creada la pestaña, muéstrame la misma tabla de ganadores aquí en el chat para poder leerla en vivo.</pre>
+        <p>Respuesta de Gemini:</p>
+        <blockquote class="winners__response">El sorteo aleatorio se ejecutó sobre 765 números pagados distribuidos en las 20 pestañas de vendedores (sin repetición de tickets ganadores) y se guardó en la nueva pestaña Resultados Sorteo de Rifa a beneficio Fer Armesto.</blockquote>
+        <p>La tabla de ganadores de arriba es exactamente la que entregó Gemini.</p>
+      </details>
     </section>
 
     <!-- ============================== HISTORIA -->
@@ -63,78 +119,6 @@
           <li>Por eso estamos realizando una rifa a beneficio para ayudar a la Fran y Panchito con los gastos que han tenido durante este difícil proceso y con los que puedan venir más adelante.</li>
         </ul>
       </div>
-      <p class="story__ticket">Cada número tiene un valor de <strong>$2.000</strong> — ¡cada número es una oportunidad para ayudar!</p>
-    </section>
-
-    <!-- ============================== CÓMO PARTICIPAR -->
-    <section class="section how">
-      <h2 class="section__title">¿Cómo participo?</h2>
-      <ol class="how__steps">
-        <li class="card how__step"><span class="how__num">1</span>Elige a tu encargado(a) y tus números de la suerte.</li>
-        <li class="card how__step"><span class="how__num">2</span>Resérvalos aquí mismo con tu nombre y teléfono.</li>
-        <li class="card how__step"><span class="how__num">3</span>Transfiere $2.000 por número con los datos de más abajo.</li>
-        <li class="card how__step"><span class="how__num">4</span>Tu encargado(a) confirma el pago y ¡ya estás participando!</li>
-      </ol>
-    </section>
-
-    <!-- ============================== NÚMEROS -->
-    <section class="section numbers" id="numeros">
-      <h2 class="section__title">Elige tus números</h2>
-
-      <div class="numbers__controls">
-        <label class="numbers__label" for="vendedor-select">Encargado(a):</label>
-        <select id="vendedor-select" class="numbers__select" aria-label="Elegir encargado o encargada"></select>
-      </div>
-
-      <div class="numbers__legend">
-        <span class="legend legend--free">Disponible</span>
-        <span class="legend legend--reserved">Reservado</span>
-        <span class="legend legend--paid">Pagado</span>
-      </div>
-
-      <div class="numbers__grid" id="grid" role="list"></div>
-      <p class="numbers__hint" id="grid-hint">Puedes seleccionar varios números a la vez 😉</p>
-    </section>
-
-    <!-- ============================== PREMIOS -->
-    <section class="section prizes">
-      <h2 class="section__title">Premios</h2>
-      <div class="card prizes__card">
-        <ul class="prizes__list">
-          <li>🧺 2 canastas gourmet del sur (queso, miel, mermelada casera, sopaipillas para freír, aceitunas, maní y papas fritas)</li>
-          <li>🥤 Licuadora</li>
-          <li>🍚 Olla arrocera</li>
-          <li>🎬 Entrada doble al cine</li>
-          <li>🩺 Uniforme clínico <a href="https://instagram.com/scrubsmania" target="_blank" rel="noopener">@scrubsmania</a></li>
-          <li>💍 2 pares de aros de arcilla <a href="https://instagram.com/aliciamorrisclay" target="_blank" rel="noopener">@aliciamorrisclay</a></li>
-          <li>🦷 Limpieza dental</li>
-          <li>🥪 Sandwichera viral</li>
-          <li>🔌 Minipimer</li>
-          <li>🤱 2 asesorías de lactancia o evaluación MOF</li>
-          <li>🍞 3 panes de hogazas + 2 cajas de bollería <a href="https://www.instagram.com/pan.presente/" target="_blank"
-              rel="noopener">@pan.presente</a></li>
-          <li>🍷 Caja de 6 vinos</li>
-          <li>🥂 Botella de licor Nuvo L'SPIRIT de París</li>
-          <li>🪂 Un vuelo en parapente <a href="https://instagram.com/peucoparapentes" target="_blank" rel="noopener">@peucoparapentes</a></li>
-        </ul>
-        <p class="prizes__more">¡Y muchos premios sorpresa! 🎁</p>
-      </div>
-    </section>
-
-    <!-- ============================== TRANSFERENCIA -->
-    <section class="section transfer">
-      <h2 class="section__title">Datos de transferencia</h2>
-      <div class="card transfer__card">
-        <dl class="transfer__data">
-          <div><dt>Nombre</dt><dd>Daniela Beatriz Sandoval Heijboer</dd></div>
-          <div><dt>RUT</dt><dd>17.659.501-9</dd></div>
-          <div><dt>Banco</dt><dd>Mercado Pago</dd></div>
-          <div><dt>Tipo de cuenta</dt><dd>Cuenta Vista</dd></div>
-          <div><dt>N° de cuenta</dt><dd>1012244925</dd></div>
-          <div><dt>Correo</dt><dd>danielasandovalheijboer@gmail.com</dd></div>
-        </dl>
-        <button class="btn btn--secondary" id="copy-transfer" type="button">📋 Copiar datos</button>
-      </div>
     </section>
 
   </main>
@@ -143,48 +127,6 @@
     <p class="footer__heart">💗</p>
     <p class="footer__thanks">Gracias por el apoyo</p>
   </footer>
-
-  <!-- ============================== BARRA DE SELECCIÓN -->
-  <div class="selectbar" id="selectbar" hidden>
-    <span class="selectbar__text" id="selectbar-text">—</span>
-    <button class="btn btn--primary" id="selectbar-btn" type="button">Reservar 💗</button>
-  </div>
-
-  <!-- ============================== MODAL RESERVA -->
-  <div class="modal" id="modal" hidden>
-    <div class="modal__backdrop" data-close></div>
-    <div class="modal__box card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button class="modal__close" type="button" data-close aria-label="Cerrar">✕</button>
-
-      <div id="modal-form-view">
-        <h3 class="modal__title" id="modal-title">Reservar <span id="modal-numeros">—</span></h3>
-        <p class="modal__vendor">Encargado(a): <strong id="modal-vendedor">—</strong> · Total: <strong id="modal-total">—</strong></p>
-        <form id="reserva-form">
-          <label class="field">
-            <span>Tu nombre</span>
-            <input type="text" id="input-nombre" required maxlength="80" autocomplete="name" placeholder="Nombre y apellido" />
-          </label>
-          <label class="field">
-            <span>Tu teléfono</span>
-            <input type="tel" id="input-telefono" required maxlength="20" autocomplete="tel" placeholder="+56 9 1234 5678" />
-          </label>
-          <p class="modal__error" id="modal-error" hidden></p>
-          <button class="btn btn--primary modal__submit" type="submit" id="modal-submit">Reservar 💗</button>
-        </form>
-      </div>
-
-      <div id="modal-success-view" hidden>
-        <h3 class="modal__title">¡Número reservado! 🎉</h3>
-        <p class="modal__success-text">
-          Reservaste <strong id="success-numeros">—</strong> con <strong id="success-vendedor">—</strong>.
-          Ahora transfiere <strong id="success-total">—</strong> a los datos de la sección
-          <em>Datos de transferencia</em> y tu encargado(a) confirmará el pago. ¡Gracias por ayudar a Fer! 💗
-        </p>
-        <p class="modal__error" id="success-warning" hidden></p>
-        <button class="btn btn--primary" type="button" data-close>Listo</button>
-      </div>
-    </div>
-  </div>
 
   <script src="js/app.js"></script>
 </body>

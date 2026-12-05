@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>" />
 </head>
 <body>
@@ -19,7 +19,7 @@
   <header class="hero">
     <p class="hero__kicker">Rifa a beneficio de</p>
     <h1 class="hero__title">Fernanda</h1>
-    <p class="hero__subtitle">¡Gracias por participar! 💗</p>
+    <p class="hero__subtitle">La rifa finalizó · <span class="nowrap">¡Ya tenemos ganadores! 🎉</span></p>
     <a class="btn btn--primary hero__cta" href="#ganadores">Ver ganadores 🎉</a>
   </header>
 
@@ -28,7 +28,7 @@
     <!-- ============================== AGRADECIMIENTO + RECAUDACIÓN (rifa finalizada) -->
     <section class="section progress" id="progreso" aria-live="polite">
       <div class="card progress__card">
-        <h2 class="thanks__title">¡Gracias por participar! 💗</h2>
+        <h2 class="thanks__title">¡Gracias por participar!</h2>
         <p class="thanks__text">
           La rifa ya finalizó. Gracias a cada persona que compró su número, a los encargados(as) que vendieron
           con tanto cariño y a quienes donaron los premios. Todo lo reunido va en ayuda de Fer, la Fran y Panchito.
@@ -36,18 +36,18 @@
         <div class="progress__amounts">
           <div>
             <span class="progress__label">Recaudamos</span>
-            <strong class="progress__raised" id="recaudado">—</strong>
+            <strong class="progress__raised" id="recaudado">$1.630.000</strong>
           </div>
           <div class="progress__goal-wrap">
             <span class="progress__label">Meta</span>
-            <strong class="progress__goal" id="meta">—</strong>
+            <strong class="progress__goal" id="meta">$2.000.000</strong>
           </div>
         </div>
-        <div class="progress__bar" role="progressbar" aria-label="Recaudación final" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barra">
-          <div class="progress__fill" id="barra-fill"></div>
-          <span class="progress__pct" id="porcentaje">0%</span>
+        <div class="progress__bar" role="progressbar" aria-label="Recaudación final" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82" id="barra">
+          <div class="progress__fill" id="barra-fill" style="width: 82%"></div>
+          <span class="progress__pct" id="porcentaje">82%</span>
         </div>
-        <p class="progress__missing" id="faltan">Cargando datos de la rifa…</p>
+        <p class="progress__missing" id="faltan">¡Juntos reunimos $1.630.000 para Fer! Gracias por tanto cariño 💗</p>
         <p class="progress__updating" id="updating" hidden>🔄 Actualizando datos…</p>
       </div>
     </section>
@@ -56,28 +56,126 @@
     <!-- Resultado oficial: sorteo realizado con Google Gemini sobre el Google Sheet de la rifa.
          Un ticket se identifica por encargado(a) + número: cada pestaña tiene sus propios números del 1 al 50. -->
     <section class="section winners" id="ganadores">
-      <h2 class="section__title">Premios y ganadores 🎉</h2>
+      <h2 class="section__title">Premios y ganadores</h2>
       <p class="winners__intro">
-        Gracias a todos los que participaron y ayudaron a Fer 💗. Estos son los resultados del sorteo.
-        Recuerda que cada número se identifica junto a su <strong>encargado(a)</strong>.
+        Estos son los resultados oficiales del sorteo. Cada número se identifica junto a su
+        <strong>encargado(a)</strong>, ya que cada encargado(a) tiene sus propios números del 1 al 50.
       </p>
 
-      <ol class="winners__list">
-        <li class="card winner"><span class="winner__prize-num">1</span><div><p class="winner__prize">canasta 1: 1 queso del sur, y 1 miel del sur, mermelada casera, sopaipillas para freír</p><p class="winner__ticket"><strong>N° 22 - Ximena Martens</strong></p><p class="winner__vendor">Encargado(a): Anita Vives</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">2</span><div><p class="winner__prize">canasta 2: 1 queso del sur, y 1 miel del sur, mermelada casera</p><p class="winner__ticket"><strong>N° 12 - Valeska Valenzuela</strong></p><p class="winner__vendor">Encargado(a): Vale Ortega</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">3</span><div><p class="winner__prize">Licuadora</p><p class="winner__ticket"><strong>N° 33 - Billy Fuentes</strong></p><p class="winner__vendor">Encargado(a): Jean Fuentes</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">5</span><div><p class="winner__prize">Entrada doble al cine</p><p class="winner__ticket"><strong>N° 15 - Natalia Corvalan</strong></p><p class="winner__vendor">Encargado(a): Pola</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">6</span><div><p class="winner__prize">uniforme clínico <a href="https://instagram.com/scrubsmania" target="_blank" rel="noopener">@scrubsmania</a></p><p class="winner__ticket"><strong>N° 18 - AMANDA SINGH</strong></p><p class="winner__vendor">Encargado(a): Belén Vega</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">7</span><div><p class="winner__prize">2 pares de aros arcilla <a href="https://instagram.com/aliciamorrisclay" target="_blank" rel="noopener">@aliciamorrisclay</a></p><p class="winner__ticket"><strong>N° 23 - Betzaida Méndez</strong></p><p class="winner__vendor">Encargado(a): Javi Lecannelier</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">8</span><div><p class="winner__prize">Limpieza Dental</p><p class="winner__ticket"><strong>N° 7 - Ignacio Barrios</strong></p><p class="winner__vendor">Encargado(a): Francisco Barrios</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">9</span><div><p class="winner__prize">Sandwichera viral</p><p class="winner__ticket"><strong>N° 31 - Mirta Morel</strong></p><p class="winner__vendor">Encargado(a): Cami Iglesias</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">10</span><div><p class="winner__prize">Minipimer</p><p class="winner__ticket"><strong>N° 19 - Gonzalo hurtado</strong></p><p class="winner__vendor">Encargado(a): Nicolás Cárdenas</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">11</span><div><p class="winner__prize">2 asesorías lactancia o evaluacion MOF</p><p class="winner__ticket"><strong>N° 3 - Eduardo Paredes</strong></p><p class="winner__vendor">Encargado(a): Paz Hurtado</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">12</span><div><p class="winner__prize">3 panes de hogazas más 2 cajas de bolleria <a href="https://www.instagram.com/pan.presente/" target="_blank" rel="noopener">@pan.presente</a></p><p class="winner__ticket"><strong>N° 13 - Camila Woldarsky</strong></p><p class="winner__vendor">Encargado(a): Javi Urzúa</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">13</span><div><p class="winner__prize">Caja de 12 vinos</p><p class="winner__ticket"><strong>N° 44 - Víctor Makrinov</strong></p><p class="winner__vendor">Encargado(a): Víctor Makrinov</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">14</span><div><p class="winner__prize">Botella Licor Nuvo L' SPIRIT de PARIS</p><p class="winner__ticket"><strong>N° 9 - María Isabel Vives</strong></p><p class="winner__vendor">Encargado(a): Antonia y Agustín Barrios</p></div></li>
-        <li class="card winner"><span class="winner__prize-num">15</span><div><p class="winner__prize">Un vuelo en parapente <a href="https://instagram.com/peucoparapentes" target="_blank" rel="noopener">@peucoparapentes</a></p><p class="winner__ticket"><strong>N° 16 - Leonor Pavez</strong></p><p class="winner__vendor">Encargado(a): Camila Polanco</p></div></li>
-      </ol>
+      <ul class="winners__list">
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🧺</span><h3 class="winner__prize">Canasta 1: queso y miel del sur, mermelada casera y sopaipillas para freír</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Ximena Martens</p>
+            <p class="winner__meta"><span class="winner__num">N° 22</span><span>Encargado(a): <strong>Anita Vives</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🧺</span><h3 class="winner__prize">Canasta 2: queso y miel del sur y mermelada casera</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Valeska Valenzuela</p>
+            <p class="winner__meta"><span class="winner__num">N° 12</span><span>Encargado(a): <strong>Vale Ortega</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🥤</span><h3 class="winner__prize">Licuadora</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Billy Fuentes</p>
+            <p class="winner__meta"><span class="winner__num">N° 33</span><span>Encargado(a): <strong>Jean Fuentes</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🎬</span><h3 class="winner__prize">Entrada doble al cine</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Natalia Corvalan</p>
+            <p class="winner__meta"><span class="winner__num">N° 15</span><span>Encargado(a): <strong>Pola</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🩺</span><h3 class="winner__prize">Uniforme clínico <a href="https://instagram.com/scrubsmania" target="_blank" rel="noopener">@scrubsmania</a></h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Amanda Singh</p>
+            <p class="winner__meta"><span class="winner__num">N° 18</span><span>Encargado(a): <strong>Belén Vega</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">💍</span><h3 class="winner__prize">2 pares de aros de arcilla <a href="https://instagram.com/aliciamorrisclay" target="_blank" rel="noopener">@aliciamorrisclay</a></h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Betzaida Méndez</p>
+            <p class="winner__meta"><span class="winner__num">N° 23</span><span>Encargado(a): <strong>Javi Lecannelier</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🦷</span><h3 class="winner__prize">Limpieza dental</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Ignacio Barrios</p>
+            <p class="winner__meta"><span class="winner__num">N° 7</span><span>Encargado(a): <strong>Francisco Barrios</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🥪</span><h3 class="winner__prize">Sandwichera viral</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Mirta Morel</p>
+            <p class="winner__meta"><span class="winner__num">N° 31</span><span>Encargado(a): <strong>Cami Iglesias</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🔌</span><h3 class="winner__prize">Minipimer</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Gonzalo Hurtado</p>
+            <p class="winner__meta"><span class="winner__num">N° 19</span><span>Encargado(a): <strong>Nicolás Cárdenas</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🤱</span><h3 class="winner__prize">2 asesorías de lactancia o evaluación MOF</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Eduardo Paredes</p>
+            <p class="winner__meta"><span class="winner__num">N° 3</span><span>Encargado(a): <strong>Paz Hurtado</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🍞</span><h3 class="winner__prize">3 panes de hogaza + 2 cajas de bollería <a href="https://www.instagram.com/pan.presente/" target="_blank" rel="noopener">@pan.presente</a></h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Camila Woldarsky</p>
+            <p class="winner__meta"><span class="winner__num">N° 13</span><span>Encargado(a): <strong>Javi Urzúa</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🍷</span><h3 class="winner__prize">Caja de 12 vinos</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Víctor Makrinov</p>
+            <p class="winner__meta"><span class="winner__num">N° 44</span><span>Encargado(a): <strong>Víctor Makrinov</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🥂</span><h3 class="winner__prize">Botella de licor Nuvo L'SPIRIT de París</h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">María Isabel Vives</p>
+            <p class="winner__meta"><span class="winner__num">N° 9</span><span>Encargado(a): <strong>Antonia y Agustín Barrios</strong></span></p>
+          </div>
+        </li>
+        <li class="card winner">
+          <div class="winner__head"><span class="winner__icon" aria-hidden="true">🪂</span><h3 class="winner__prize">Un vuelo en parapente <a href="https://instagram.com/peucoparapentes" target="_blank" rel="noopener">@peucoparapentes</a></h3></div>
+          <div class="winner__body">
+            <p class="winner__label">Ganador(a)</p>
+            <p class="winner__name">Leonor Pavez</p>
+            <p class="winner__meta"><span class="winner__num">N° 16</span><span>Encargado(a): <strong>Camila Polanco</strong></span></p>
+          </div>
+        </li>
+      </ul>
 
       <p class="winners__contact">Si eres ganador(a), tu encargado(a) se pondrá en contacto contigo para coordinar la entrega de tu premio. 🎁</p>
 
@@ -104,7 +202,7 @@
 5. Resultado en pantalla: Una vez creada la pestaña, muéstrame la misma tabla de ganadores aquí en el chat para poder leerla en vivo.</pre>
         <p>Respuesta de Gemini:</p>
         <blockquote class="winners__response">El sorteo aleatorio se ejecutó sobre 765 números pagados distribuidos en las 20 pestañas de vendedores (sin repetición de tickets ganadores) y se guardó en la nueva pestaña Resultados Sorteo de Rifa a beneficio Fer Armesto.</blockquote>
-        <p>La tabla de ganadores de arriba es exactamente la que entregó Gemini.</p>
+        <p>Los ganadores publicados arriba corresponden exactamente a la tabla entregada por Gemini.</p>
       </details>
     </section>
 
@@ -128,6 +226,6 @@
     <p class="footer__thanks">Gracias por el apoyo</p>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>

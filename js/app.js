@@ -24,7 +24,6 @@ async function cargarDatos() {
   if (previo) {
     data = previo;
     renderProgreso();
-    setUpdating(true);
   }
 
   try {
